@@ -217,7 +217,7 @@ plate-system-offline/
 
 ## Notes
 
-- *Repository:* the `wheels/` folder is part of the offline delivery package. It is not tracked in this Git repository because several wheel files exceed the 100 MB per-file limit of the hosting service. Everything else, including both models, is in the repository.
+- *Repository:* the `wheels/` files are not committed to this Git repository because several wheel files exceed the 100 MB per-file limit of the hosting service. The complete wheels set is published on the repository's Releases page (release "Offline libraries (wheels)", tag `offline-v1`) as a split zip. Everything else, including both models, is in the repository.
 - *Updating:* change `app.py` and restart the run script (or rebuild the container). Records and the watchlist are in `data/`, so they carry over.
 - *Testing:* a sample plate photo posted to `/detect` should return the plate text with a high OCR confidence; the records page and the CSV export should open; a live phone test should show the green plate box, the blue vehicle box, and a saved record after a clear scan.
 - *Known limits:* rickshaw is not a class in the general model, so rickshaws are labelled only after fine-tuning; vehicle type is empty on close-up plate photos; tilted plate straightening is planned with the fine-tuning round.
