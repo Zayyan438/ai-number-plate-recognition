@@ -43,7 +43,7 @@ blinker, certifi, charset-normalizer, click, coloredlogs, contourpy, cycler, fil
 ## Notes
 
 - Total size of this folder: about **438 MB**. The largest file is the PyTorch CPU wheel (about 196 MB).
-- This folder is **not tracked in the Git repository**: several wheels exceed the 100 MB per-file limit of the hosting service. It travels with the offline delivery package instead.
+- These wheel files are not committed to the Git repository itself, because several exceed the 100 MB per-file limit. The complete set is published on the repository's Releases page (release "Offline libraries (wheels)", tag `offline-v1`) as a split zip: download all five parts (`wheels-part-aa` to `wheels-part-ae`), join them into `wheels.zip`, and unzip. The same folder also travels with the offline delivery package.
 - Do not rename or delete individual wheel files: the install resolves the exact pinned versions from `requirements.txt`, and a missing file stops the offline install.
 - To rebuild this folder on a machine with internet (maintainers only):
 
